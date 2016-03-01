@@ -19,8 +19,7 @@ The core API required for plottable Elements is as follows:
 
 1. The constructor has to infer the dimensions from the data if not supplied otherwise needs to confirm supplied dimensions exist.
 1. The ``dimension_values`` method is used to provide a backend agnosticzAPI to access an array of values associated with dimension.
-1. The ``range`` method computes the minimum and maximum of each dimension
-1. in an Element.
+1. The ``range`` method computes the minimum and maximum of each dimension in an Element.
 1. The ``__len__`` method returns the number of samples in the object
 
 Additionally some Elements offer the following API:
