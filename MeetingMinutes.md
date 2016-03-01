@@ -112,7 +112,7 @@ Continuum: Jean-Luc, Philipp, Jim, Ryan
 
 1. [x] **ACTION Philipp:** Make a PR with commentary around his work on first user story, laying out options for data access, for Met Office feedback.  Clearly label which bits of any notebooks would eventually be in a library, and which would be user-level code examples.  E.g. in current notebooks, all class definitions would go into cube-explorer, not user notebooks.
 
-1. [*] **ACTION Continuum:** Create a document (at least some bullet points on the cube-explorer wiki?) discussing overlap between the various libraries involved -- should some of the available functionality of some libraries be deprecated, with those operations more naturally/efficiently/effectively performed elsewhere?  It would be good to suggest best practice for when to use features from Cartopy and from HoloViews.
+1. [x] **ACTION Continuum:** Create a document (at least some bullet points on the cube-explorer wiki?) discussing overlap between the various libraries involved -- should some of the available functionality of some libraries be deprecated, with those operations more naturally/efficiently/effectively performed elsewhere?  It would be good to suggest best practice for when to use features from Cartopy and from HoloViews.
 
 
 
@@ -178,7 +178,8 @@ Attending: Mark Hedley, Philip Elson, Jean-Luc Stevens, Philipp Rudiger, James B
       - For the first month we'll probably focus on directly using git, but once we have things worth spreading outside the immediate people involved, we'll focus more on distributing software via formal releases in conda
    - We'll use PRs for code review -- first Continuum will review internally, then Met Office will approve and apply the changes to the main repo.  PRs will usually include some sample notebooks allowing review.
    - To avoid having to pass around a lot of large data files, we'll use Iris's support for URI, local file, and OPeNDAP data sources, using publicly available data
-   - We can also use two smaller data sources inside the SciTools <https://github.com/SciTools> repository (~~**ACTION The Met:**~~ send pointers to them and examples of usage if possible)
+   - We can also use two smaller data sources inside the SciTools <https://github.com/SciTools> repository
+   - [x] **ACTION The Met:** Send pointers to them and examples of usage if possible)
    - Continuum will discuss development on an open channel, keeping the Met in the loop rather than waiting until software is consider complete
    - [x] **ACTION Jean-Luc:** Send out instructions on setting up gitter for the git repo for use in such discussions
 
