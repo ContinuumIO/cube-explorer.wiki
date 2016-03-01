@@ -88,14 +88,13 @@ covers just the minimum requirements but can in future be expanded to
 allow operations on the data including slicing and aggregation.
 
 Pros:
-  * Good separation of concerns HoloViews does not need to know anything
-  	about projections or transforms.
+  * Good separation of concerns HoloViews does not need to know anything about projections or transforms.
+  * Allows developing the interfaces first and then think about integrating them in a general way in HoloViews or Iris as appropriate.
+  * Easiest to implement.
 
 Cons:
-  * Requires custom versions of most Element and plot types to support
-    coordinate reference systems properly.
-  * Elements with and without coordinate systems cannot be mixed in
-    an Overlay.
+  * Requires custom versions of most Element and plot types to support coordinate reference systems properly.
+  * Elements with and without coordinate systems cannot be mixed in an Overlay.
 
 Extensions:
 
