@@ -98,7 +98,7 @@ Cons:
 
 Extensions:
 
-1. After developing a cube based interface in the cube-explorer project develop a general interface in HoloViews to support ND data arrays, of which the Iris cube interface becomes one particular example.
+1. After developing a cube based interface in the cube-explorer project develop a general interface in HoloViews to support ND data arrays, of which the Iris cube interface becomes one particular example (xarray being another example).
 
 1. Integrate the interface with Iris such that Cubes have method to easily convert to HoloViews objects (as an example see the imagen project).
 
