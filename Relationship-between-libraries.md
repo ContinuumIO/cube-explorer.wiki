@@ -94,6 +94,8 @@ Pros:
 Cons:
   * Requires custom versions of most Element and plot types to support
     coordinate reference systems properly.
+  * Elements with and without coordinate systems cannot be mixed in
+    an Overlay.
 
 Extensions:
 
@@ -110,6 +112,8 @@ projections within HoloViews itself as much as possible.
 Pros:
   * Does not require reimplementing custom plot classes in
     cube-explorer project.
+  * Would allow for regular and custom Element types to be mixed
+    in an Overlay.
 
 Cons:
   * HoloViews itself would need to become more aware of both projections
