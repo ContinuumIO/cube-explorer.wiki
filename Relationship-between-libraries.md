@@ -45,6 +45,12 @@ optional associated coordinate systems. It provides functionality to
 store and load data, metadata and coordinates in a Cube. The Cube
 itself offers a broad API to slice, aggregate and sample the data.
 
+HoloViews should avoid reimplementing any of the slicing, aggregating
+or loading machinery, instead letting the Cube handle that. Similarly
+the plotting functions provided by Iris can be reused directly
+by HoloViews without having to reimplement the coordinate and coordinate
+reference system handling.
+
 Cartopy
 -------
 
@@ -53,6 +59,13 @@ working with custom geographic projections. It integrates with
 matplotlib using the transform and projection arguments, which specify
 the coordinate system the data is situated in and the coordinate
 system the data is plotted in respectively.
+
+The relationship between HoloViews and Cartopy is less clear, the
+HoloViews matplotlib plotting backend could theoretically handle
+both projections and transforms directly. However the transform (or
+data coordinate system) should be tightly coupled to the actual data,
+so custom Element types, which explicitly know about coordinate-reference
+systems is likely preferable.
 
 Principles
 ----------
