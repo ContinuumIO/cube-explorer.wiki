@@ -119,3 +119,16 @@ Cons:
   * HoloViews itself would need to become more aware of both projections
     and transforms.
   * Would require reimplementing some chunks of Iris plotting functions
+
+Proposal III
+------------
+
+One, two dimensional iris Cubes could be hooked up to a display hook directly without wrapping in a HoloViews objects.
+
+Pros:
+  * No wrapping allows methods on cubes to be used directly providing a more familiar interface to iris users.
+
+Cons:
+  * Cannot easily be composed because HoloViews expects a certain API from its Elements. Cubes would have to mirror a significant portion of the HoloViews API, i.e. all the methods on ``Dimensioned`` objects.
+
+Notes: 1D or 2D iris Cubes could still be made directly visible with a display hook, which automatically wraps it in a corresponding Element type, higher-dimensional cubes would continue to just display a regular repr.
