@@ -1,3 +1,43 @@
+# 2016-03-01
+
+Attendees: Mark, Philip (Met); Jim, Jean-Luc, Philipp, Ryan (Continuum)
+
+Additional agenda item: Mark wants to talk about extending the user stories and having multiple inputs
+
+1. Review action items
+    * Resurrecting the original notebook no longer relevant; should consider done
+    * Setting up Travis will occur as soon as permission granted; Continuum has authority only to set up on our fork
+    * [ ] **ACTION Met:** Provide Continuum permission to set up Travis and edit Wiki for main repository
+    * [x] **ACTION Continuum:** Investigate checkboxes in Wiki
+    * [x] **ACTION Continuum:** Investigate Github's template support for PRs -- can we use this for a user story template? Met agrees this is worth investigating.  [Jim/Jean-Luc: On investigation, there's only one template for all PRs or all issues; not clear how to have one just for user stories]
+
+2. Jean-Luc update around testing
+    * Need to add a travis.yml
+    * Added a PR to main repository rather than against Continuum's repo as intended
+    * Options: test only on main repo, or also on Continuum fork
+    * [ ] **ACTION Continuum:** Jean-Luc and Philipp to decide best way to set up testing
+
+3. Philipp update around proposal document
+    * Summarized the document <https://github.com/ContinuumIO/cube-explorer/wiki/Relationship-between-libraries> that he created about how the various libraries relate to each other
+    * Discussion around how to reliably locate latitude and longitude axes, given that they can have different names
+        * Answer from the Met: once it's clearly geo data, can simply ask for the x or y axes, as in `cube.coords(axis='x')`
+        * [ ] **ACTION Met:** Provide further guidance to Continuum around this issue if needed
+    * Agreement that proposal 1 makes sense and represents what's been done in Philipp's current PR <https://github.com/CubeBrowser/cube-explorer/pull/5_>
+    * [ ] **ACTION Met**: Look at the proposal document and get back to Continuum with feedback
+    * [ ] **ACTION Continuum:** Philipp to add proposal 3, listing option to make cubes automatically display themselves using rich display types just as HoloViews objects do, in cases where that's feasible
+
+4. New requests from Mark
+    * Wants to start thinking about combining data multiple cubes at once into layouts and overlays
+    * [ ] **ACTION Mark:** Give Continuum a richer set of data for examples, allowing combination of cubes
+    * Will need to describe multiple collections going together and how the figure should look (i.e. axes, data overlays, etc.)
+    * Mark described a use case for colocation of data
+    * Mark emphasizes that it's OK if we don't have a clever answer for every new use case, as long as we can clearly warn when things are being combined in unsupported ways
+
+5. Misc
+* [ ] **ACTION Ryan:** Set up a phone-in solution alongside Hangouts for cases where there are technical difficulties
+* [ ] **ACTION Met:** Provide notes and proposals for naming conventions
+
+
 # 2016-02-23
 
 Neil joined call, Mark brought him up to speed
