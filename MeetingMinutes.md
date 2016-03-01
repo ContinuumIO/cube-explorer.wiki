@@ -179,7 +179,7 @@ Attending: Mark Hedley, Philip Elson, Jean-Luc Stevens, Philipp Rudiger, James B
    - We'll use PRs for code review -- first Continuum will review internally, then Met Office will approve and apply the changes to the main repo.  PRs will usually include some sample notebooks allowing review.
    - To avoid having to pass around a lot of large data files, we'll use Iris's support for URI, local file, and OPeNDAP data sources, using publicly available data
    - We can also use two smaller data sources inside the SciTools <https://github.com/SciTools> repository
-   - [x] **ACTION The Met:** Send pointers to them and examples of usage if possible)
+   - [x] **ACTION The Met:** Send pointers to them and examples of usage if possible
    - Continuum will discuss development on an open channel, keeping the Met in the loop rather than waiting until software is consider complete
    - [x] **ACTION Jean-Luc:** Send out instructions on setting up gitter for the git repo for use in such discussions
 
