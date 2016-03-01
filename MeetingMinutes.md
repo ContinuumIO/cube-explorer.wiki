@@ -4,12 +4,12 @@ Neil joined call, Mark brought him up to speed
 
 Jim went over action items and status updates:
 
-* Jean-Luc finished JupyterHub setup and has whitelist approach, just need access
+1. Jean-Luc finished JupyterHub setup and has whitelist approach, just need access
     * Jean-Luc suggests using JupyterHub to show via screen share for weekly meetings, so that people can then easily try out *whatever has been demoed
     * Anaconda cloud at some point in next few months is expected to have live notebook support, so the JupyterHub solution may be temporary
     * Mark excited to get things “spread out” and get a lot of collaborators involved
     * There is a short README in share/ on JupyterHub server explaining how to share notebooks
-* Philipp submitted PR for proposal on how to structure things in general, how to wrap Iris cubes, and demonstrated this
+1. Philipp submitted PR for proposal on how to structure things in general, how to wrap Iris cubes, and demonstrated this
     * Prototype notebook from last week contained code and examples interleaved
     * Had a dependency on a PR in HoloViews which has now been merged
     * Still has a dependency on a PR in Iris - not yet merged
@@ -33,12 +33,58 @@ Jim went over action items and status updates:
 
 Next steps:
 
-* Mark: keep API interface as simple as possible (knock out some small things we know we want now, but don’t add a bunch to HoloViews interface)
+1. Mark: keep API interface as simple as possible (knock out some small things we know we want now, but don’t add a bunch to HoloViews interface)
     * Slicing, selection, aggregation
     * Use Wiki to show relations between Iris and HoloViews and recommendations for what to use
-* Put action items and notes in shareable place for all to see
-* Philipp to continue documenting code and notebook
-* Jean-Luc brought up there is no documentation yet about how to add a new HoloViews element
+1. Put action items and notes in shareable place for all to see
+1. Philipp to continue documenting code and notebook
+1. Jean-Luc brought up there is no documentation yet about how to add a new HoloViews element
     * Create documentation on HoloViews website around general element
     * Create documentation on Cube Explorer  for geo-specific element example that points to HoloViews documentation
-* Jim Action: Check with Met Office about posting meeting minutes to repository Wiki
+1. Jim Action: Check with Met Office about posting meeting minutes to repository Wiki
+
+
+
+# 2016-01-27
+
+Attending: Mark Hedley, Philip Elson, Jean-Luc Stevens, Philipp Rudiger, James Bednar, Ryan Renfrow
+
+1. Brainstorming around how to start:
+   - Development will be based around user stories.
+   - The Met will develop some user stories initially
+   - The Met will use those to create a template for consortium members to write their own stories
+
+1. The Met Office has set up a GitHub project <https://github.com/CubeBrowser/cube-explorer>
+   - ACTION: The Met will make github issues for some initial small set of user stories, labelling them appropriately
+   - ACTION: The Met will use the repo's wiki to create a template for a user story
+   - There will probably be one issue for the draft story (or maybe a wiki page?), plus a separate issue for brainstorming and general
+   - discussion
+   - Each user story should point to specific data, perhaps illustrated in specific notebooks, to be concrete
+   - Other issues will be raised (and tagged with an appropriate github label) for more speculative ideas that may someday turn into user stories
+   - During the project, code will be developed in this repo first and then moved into other repos as necessary (Iris, HoloViews, etc.)
+   - Long term this repo may end up being no more than a set of examples, but may also end up hosting a permanent "glue" package installable separately from Iris and HoloViews (depending primarily on the amount of code involved)
+
+1. Workflow
+   - Initially plan for Met Office to be in charge of merging pull requests into the main repo
+   - Make sure this doesn’t slow Continuum down, let them know if we need merge power
+   - Continuum will develop on a fork of the repository (now set up as <http://github.com/ContinuumIO/cube-explorer>) and submit PRs to <https://github.com/CubeBrowser/cube-explorer>
+   - ACTION: Continuum will set up Travis CI at both repositories to do continuous integration, including using flake8 to enforce PEP8 compliance for source-code formatting
+   - ACTION: Continuum will see if Anaconda Cloud will fit our needs for notebook sharing, or whether some other service would be more suitable (e.g. binder?).  Quick static example with HoloViews using Anaconda cloud: https://anaconda.org/jlstevens/test/notebook
+   - ACTION: The Met will resurrect their example notebook environment from October, as a starting point, and pass on a pointer to it
+   - For consortium members, will need an out-of-the-box installation solution for the software
+      - `conda -c <channel> install <something>` , in general
+      - We'll build conda packages on a regular but not continuous schedule, so that any release will be conda installable
+      - For the first month we'll probably focus on directly using git, but once we have things worth spreading outside the immediate people involved, we'll focus more on distributing software via formal releases in conda
+   - We'll use PRs for code review -- first Continuum will review internally, then Met Office will approve and apply the changes to the main repo.  PRs will usually include some sample notebooks allowing review.
+   - To avoid having to pass around a lot of large data files, we'll use Iris's support for URI, local file, and OPeNDAP data sources, using publicly available data
+   - We can also use two smaller data sources inside the SciTools <https://github.com/SciTools> repository (ACTION: The Met will send pointers to them and examples of usage if possible)
+   - Continuum will discuss development on an open channel, keeping the Met in the loop rather than waiting until software is consider complete
+   - ACTION: Continuum (JL) will send out instructions on setting up gitter for the git repo for use in such discussions
+
+1. Possible large-scale architecture options, along with some of my own thoughts on suitability:
+   1. Convert an Iris cube into a HoloViews object (no longer needing the original cube, at least not for plotting) -- easy to do and will provide full power of HoloViews for plotting, but unlikely to be feasible in general, since the Iris cube won't always have all the actual data within it, which could be quite large in any case
+   2. Wrap a complete Iris cube inside a HoloViews Container -- could be difficult to exploit combinatorial expressiveness of HoloViews, unless we can closely mirror the internal structure of the cube within this container
+   3. Support having HoloViews Elements store their actual data arrays (and some metadata) within a cube, and then build up a Container to collect such Elements in a way that matches a cube's structure -- requires changes to HoloViews that may seem very specific to one application, but perhaps we can express this support in a general way
+   4. Some other approach, e.g. a hybrid between these.
+
+1. We'll be guided by the initial user stories to make decisions about these options.
