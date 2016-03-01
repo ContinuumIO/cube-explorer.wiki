@@ -37,11 +37,11 @@ Next steps:
     * Slicing, selection, aggregation
     * Use Wiki to show relations between Iris and HoloViews and recommendations for what to use
 1. Put action items and notes in shareable place for all to see
-1. **ACTION Philipp:** continue documenting code and notebook
-1. **ACTION Jean-Luc:** Jean-Luc brought up there is no documentation yet about how to add a new HoloViews element
+1. [x] **ACTION Philipp:** continue documenting code and notebook
+1. [ ] **ACTION Jean-Luc:** Jean-Luc brought up there is no documentation yet about how to add a new HoloViews element
     * Create documentation on HoloViews website around general element
     * Create documentation on Cube Explorer  for geo-specific element example that points to HoloViews documentation
-1. ~~**ACTION Jim:**~~ Check with Met Office about posting meeting minutes to repository Wiki
+1. [x] ~~**ACTION Jim:**~~ Check with Met Office about posting meeting minutes to repository Wiki
 
 
 
