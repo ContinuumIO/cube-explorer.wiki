@@ -171,7 +171,7 @@ Attending: Mark Hedley, Philip Elson, Jean-Luc Stevens, Philipp Rudiger, James B
    - Continuum will develop on a fork of the repository (now set up as <http://github.com/ContinuumIO/cube-explorer>) and submit PRs to <https://github.com/CubeBrowser/cube-explorer>
    - [ ] **ACTION Continuum:** Set up Travis CI at both repositories to do continuous integration, including using flake8 to enforce PEP8 compliance for source-code formatting
    - [x] **ACTION Continuum:** See if Anaconda Cloud will fit our needs for notebook sharing, or whether some other service would be more suitable (e.g. binder?).  Quick static example with HoloViews using Anaconda cloud: https://anaconda.org/jlstevens/test/notebook
-   - [x] **ACTION The Met:** resurrect the Met's example notebook environment from October, as a starting point, and pass on a pointer to it [superseded by events]
+   - [x] **ACTION The Met:** resurrect the Met's example notebook environment from October, as a starting point, and pass on a pointer to it <https://github.com/pelson/iris-cube-nav>
    - For consortium members, will need an out-of-the-box installation solution for the software
       - `conda -c <channel> install <something>` , in general
       - We'll build conda packages on a regular but not continuous schedule, so that any release will be conda installable
