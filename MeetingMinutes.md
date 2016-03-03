@@ -21,14 +21,14 @@ Additional agenda item: Mark wants to talk about extending the user stories and 
     * Summarized the document <https://github.com/ContinuumIO/cube-explorer/wiki/Relationship-between-libraries> that he created about how the various libraries relate to each other
     * Discussion around how to reliably locate latitude and longitude axes, given that they can have different names
         * Answer from the Met: once it's clearly geo data, can simply ask for the x or y axes, as in `cube.coords(axis='x')`
-        * [ ] **ACTION Met:** Provide further guidance to Continuum around this issue if needed
+        * [x] **ACTION Met:** Provide further guidance to Continuum around this issue if needed
     * Agreement that proposal 1 makes sense and represents what's been done in Philipp's current PR <https://github.com/CubeBrowser/cube-explorer/pull/5_>
     * [ ] **ACTION Met**: Look at the proposal document and get back to Continuum with feedback
-    * [ ] **ACTION Continuum:** Philipp to add proposal 3, listing option to make cubes automatically display themselves using rich display types just as HoloViews objects do, in cases where that's feasible
+    * [x] **ACTION Continuum:** Philipp to add proposal 3, listing option to make cubes automatically display themselves using rich display types just as HoloViews objects do, in cases where that's feasible
 
 4. New requests from Mark
     * Wants to start thinking about combining data multiple cubes at once into layouts and overlays
-    * [ ] **ACTION Mark:** Give Continuum a richer set of data for examples, allowing combination of cubes
+    * [x] **ACTION Mark:** Give Continuum a richer set of data for examples, allowing combination of cubes
     * Will need to describe multiple collections going together and how the figure should look (i.e. axes, data overlays, etc.)
     * Mark described a use case for colocation of data
     * Mark emphasizes that it's OK if we don't have a clever answer for every new use case, as long as we can clearly warn when things are being combined in unsupported ways
