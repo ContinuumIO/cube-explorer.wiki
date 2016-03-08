@@ -1,3 +1,31 @@
+# 2016-03-08
+
+Attendees: Mark (Met); Jim, Jean-Luc, Philipp, Ryan (Continuum)
+
+1. Travis CI is nearly set up; see PR
+    * Nose tests running
+    * Coverage via Coveralls
+    * Build fails for Python 3.5 due to issue with Iris
+    * [ ] **ACTION Jean-Luc and Mark:** follow up on Gitter to resolve issue
+2. Iris PR from Philipp has been merged, JupyterHub updated with latest
+3. Building on the three proposals in https://github.com/ContinuumIO/cube-explorer/wiki/Relationship-between-libraries ,
+the Continuum team has worked out a fourth way that seems the most feasible: allow cubes to be just another data storage format, supported just as well as others (Pandas dataframes, etc.). This will allow cubes to be used in any HoloViews element where that makes sense, with no additional custom coding except when support for projections is required. Geo/cartopy-specific Elements can be added for plots that require such projection support, and only the projection-related code will need to be specified in their implementation.  We agreed to move forward with this implementation.
+    * [ ] **ACTION Philipp:** Mine proposals 1-3 for any functionality that will not be addressed by proposal 4, filing issues describing each item so that we can decide whether to address it later.
+4. Meanwhile, we should work out a complete story of how a geographic data user would use this approach.  We agreed that there are three "modes" that a notebook could support:
+   - Mode 1. A standard notebook, where users are expected to edit code cells to get things done
+   - Mode 2. A notebook with widgets, such that a certain set of common operations can be performed on data without editing the code, but access to the code cells remains available for anyone who wants to, and
+   - Mode 3. What looks like a normal web page, with widgets and no code, where users can only do the specific manipulations provided to them.
+   The idea is that one first develops proofs of concept in mode 1, then makes common tasks easier to do with a click for mode 2, and eventually (or for some users) access to the code is no longer needed or desirable.  We'll work out an example of this approach in parallel with the underlying library development
+5. Mark added issue #9 to repo that shows user story of data explorer starting with data files
+    * [ ] **ACTION Met:** make the corresponding data available, whether online or via a USB stick through the mail
+    * [ ] **ACTION Ryan:** Check with IT about secure FTP server for Mark to pass us more data
+6. Deliverables: We should be working towards both having a good set of example stories and associated notebooks in modes 1-3, along with a usable underlying library, by April [early or late April]?
+7. Previous action item review:
+    * Need to finish Travis setup (still need to add flake8); Jean-Luc to submit PR to Met Office and the Met will need to approve it
+    * Still need to add documentation
+    * Decide on naming issues, at least provisionally, so that the open PR can be applied
+
+
 # 2016-03-01
 
 Attendees: Mark, Philip (Met); Jim, Jean-Luc, Philipp, Ryan (Continuum)
@@ -23,7 +51,7 @@ Additional agenda item: Mark wants to talk about extending the user stories and 
         * Answer from the Met: once it's clearly geo data, can simply ask for the x or y axes, as in `cube.coords(axis='x')`
         * [x] **ACTION Met:** Provide further guidance to Continuum around this issue if needed
     * Agreement that proposal 1 makes sense and represents what's been done in Philipp's current PR <https://github.com/CubeBrowser/cube-explorer/pull/5_>
-    * [ ] **ACTION Met**: Look at the proposal document and get back to Continuum with feedback
+    * [x] **ACTION Met**: Look at the proposal document and get back to Continuum with feedback
     * [x] **ACTION Continuum:** Philipp to add proposal 3, listing option to make cubes automatically display themselves using rich display types just as HoloViews objects do, in cases where that's feasible
 
 4. New requests from Mark
@@ -34,8 +62,8 @@ Additional agenda item: Mark wants to talk about extending the user stories and 
     * Mark emphasizes that it's OK if we don't have a clever answer for every new use case, as long as we can clearly warn when things are being combined in unsupported ways
 
 5. Misc
-* [ ] **ACTION Ryan:** Set up a phone-in solution alongside Hangouts for cases where there are technical difficulties
-* [ ] **ACTION Met:** Provide notes and proposals for naming conventions
+* [x] **ACTION Ryan:** Set up a phone-in solution alongside Hangouts for cases where there are technical difficulties
+* [x] **ACTION Met:** Provide notes and proposals for naming conventions
 
 
 # 2016-02-23
