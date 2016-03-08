@@ -15,7 +15,7 @@ Additional agenda item: Mark wants to talk about extending the user stories and 
     * Need to add a travis.yml
     * Added a PR to main repository rather than against Continuum's repo as intended
     * Options: test only on main repo, or also on Continuum fork
-    * [ ] **ACTION Continuum:** Jean-Luc and Philipp to decide best way to set up testing
+    * [x] **ACTION Continuum:** Jean-Luc and Philipp to decide best way to set up testing
 
 3. Philipp update around proposal document
     * Summarized the document <https://github.com/ContinuumIO/cube-explorer/wiki/Relationship-between-libraries> that he created about how the various libraries relate to each other
