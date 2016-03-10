@@ -18,7 +18,7 @@ the Continuum team has worked out a fourth way that seems the most feasible: all
    The idea is that one first develops proofs of concept in mode 1, then makes common tasks easier to do with a click for mode 2, and eventually (or for some users) access to the code is no longer needed or desirable.  We'll work out an example of this approach in parallel with the underlying library development
 5. Mark added issue #9 to repo that shows user story of data explorer starting with data files
     * [ ] **ACTION Met:** make the corresponding data available, whether online or via a USB stick through the mail
-    * [ ] **ACTION Ryan:** Check with IT about secure FTP server for Mark to pass us more data
+    * [x] **ACTION Ryan:** Check with IT about secure FTP server for Mark to pass us more data
 6. Deliverables: We should be working towards both having a good set of example stories and associated notebooks in modes 1-3, along with a usable underlying library, by April [early or late April]?
 7. Previous action item review:
     * Need to finish Travis setup (still need to add flake8); Jean-Luc to submit PR to Met Office and the Met will need to approve it
