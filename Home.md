@@ -1,4 +1,1 @@
-Wiki for the cube-explorer project.
-
-* [[MeetingMinutes]]
-* [[Relationship between libraries]]
+Please use the [wiki at the main cube-explorer project](https://github.com/CubeBrowser/cube-explorer/wiki).
